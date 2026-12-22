@@ -1,0 +1,5 @@
+{
+  "setup": "tower",
+  "description": "Sixteen slabs, each 93 per cent of the one below and turned 7 degrees further.",
+  "inputs": {"Iterations": 16, "Slab Height": 0.2, "Shrink": 0.93, "Twist": 7.0}
+}

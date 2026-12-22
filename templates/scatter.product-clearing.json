@@ -1,0 +1,6 @@
+{
+  "setup": "scatter",
+  "description": "Loose pebble field with a clear ring around a product block. Stones may overlap; raise Min Distance to 0.28 to keep them apart.",
+  "clear_object": "product-block",
+  "inputs": {"Density": 90, "Min Distance": 0.11, "Clear Radius": 0.95, "Scale Min": 0.45, "Scale Max": 1.15, "Seed": 3}
+}

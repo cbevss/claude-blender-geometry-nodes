@@ -1,0 +1,6 @@
+{
+  "setup": "growth",
+  "description": "Stem grows over one second; leaves open behind the tip and have all finished on the last frame.",
+  "inputs": {"Window": 0.2, "Leaf Spacing": 0.11, "Stem Radius": 0.045},
+  "keyframes": {"Growth": [[1, 0.0], [24, 1.0]]}
+}

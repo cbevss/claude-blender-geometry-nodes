@@ -1,0 +1,5 @@
+{
+  "setup": "grid-wave",
+  "description": "Seamless one-second loop at 24 fps: Speed 1 cycle per second repeats every 24 frames.",
+  "inputs": {"Size": 8.0, "Spacing": 0.25, "Wavelength": 2.4, "Speed": 1.0, "Amplitude": 0.9, "Base Height": 0.08}
+}

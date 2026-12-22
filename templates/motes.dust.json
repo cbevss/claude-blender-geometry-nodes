@@ -1,0 +1,5 @@
+{
+  "setup": "motes",
+  "description": "Slow warm motes. Terminal fall speed is Gravity / Drag = 0.75 m/s.",
+  "inputs": {"Count": 900, "Gravity": 3.0, "Drag": 4.0, "Wind": 6.0, "Swirl Size": 1.2, "Radius": 0.022}
+}
